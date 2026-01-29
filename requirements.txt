@@ -1,0 +1,8 @@
+playwright==1.40.0
+trafilatura==1.6.2
+beautifulsoup4==4.12.2
+lxml==4.9.3
+requests==2.31.0
+aiohttp
+tqdm==4.66.1
+urllib3==2.1.0
